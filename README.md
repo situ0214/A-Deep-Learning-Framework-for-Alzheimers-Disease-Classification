@@ -1,2 +1,2 @@
-# A-Deep-Learning-Framework-for-Alzheimers-Disease-Classification
-A deep learning-based study of Alzheimer’s disease using OASIS-1 structural MRI data, exploring whole-brain classification and region-specific analysis through automated hippocampal and entorhinal cortex segmentation, ROI extraction, and deep learning-based classification.
+# Cross-Dataset Generalization of CNNs for MRI-Based Cognitive Impairment Classification: A Reciprocal OASIS-1 and OASIS-2 Study
+A reciprocal cross-dataset deep learning study investigating the generalization of CNN-based cognitive impairment classification using structural MRI from the OASIS-1 and OASIS-2 datasets. The project evaluates model performance across cohorts through participant-level validation.
