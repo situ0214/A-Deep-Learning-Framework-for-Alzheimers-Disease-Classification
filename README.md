@@ -1,6 +1,9 @@
 # Cross-Dataset Generalization of CNNs for MRI-Based Cognitive Impairment Classification: A Reciprocal OASIS-1 and OASIS-2 Study
 A reciprocal cross-dataset deep learning study investigating the generalization of CNN-based cognitive impairment classification using structural MRI from the OASIS-1 and OASIS-2 datasets. The project evaluates model performance across cohorts through participant-level validation.
 <h2>Introduction</h2>
+<p align="center">
+  <img src="Figures/Workflow.png" width="100%">
+</p>
 
 <p align="justify">
 This project investigates the cross-dataset generalization of Convolutional Neural Networks (CNNs) for cognitive impairment classification using structural brain MRI. The study uses two publicly available neuroimaging datasets, OASIS-1 and OASIS-2, to examine how effectively a model trained on one dataset performs when evaluated on another.
@@ -38,6 +41,7 @@ This study uses two publicly available structural MRI datasets from the Open Acc
 <p align="justify">
 Both datasets were processed using a consistent preprocessing pipeline to obtain two-dimensional sagittal MRI slices. The resulting datasets contain 10 selected slices per participant, providing 2,350 images from OASIS-1 and 1,500 images from OASIS-2. These processed images form the basis of the subsequent training and evaluation experiments.
 </p>
+
 <h2>Experimental Design and Model Configuration</h2>
 
 <p align="justify">
