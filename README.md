@@ -168,8 +168,10 @@ The following table presents the participant-level performance of the two recipr
 </tbody>
 </table>
 <p align="center">
-  <img src="Figures/03_roc_curves.png" width="100%">
+  <img src="Figures/03_roc_curves.png" width="49%">
+  <img src="Figures/05_confusion_matrices.png" width="49%">
 </p>
+
 
 
 <p align="justify">
