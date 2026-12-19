@@ -41,6 +41,9 @@ This study uses two publicly available structural MRI datasets from the Open Acc
 <p align="justify">
 Both datasets were processed using a consistent preprocessing pipeline to obtain two-dimensional sagittal MRI slices. The resulting datasets contain 10 selected slices per participant, providing 2,350 images from OASIS-1 and 1,500 images from OASIS-2. These processed images form the basis of the subsequent training and evaluation experiments.
 </p>
+<p align="center">
+  <img src="Figures/Screenshot 2026-12-20 012451.png" width="100%">
+</p>
 
 <h2>Experimental Design and Model Configuration</h2>
 
