@@ -167,6 +167,10 @@ The following table presents the participant-level performance of the two recipr
 </tr>
 </tbody>
 </table>
+<p align="center">
+  <img src="Figures/03_roc_curves.png" width="100%">
+</p>
+
 
 <p align="justify">
 <strong>Note:</strong> N denotes the number of participants evaluated. All metrics are calculated at the participant level by averaging the predicted probabilities across 10 MRI slices per participant. A classification threshold of 0.5 is used.
